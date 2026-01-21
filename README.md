@@ -1,0 +1,2 @@
+# Nami
+AI Assistant
