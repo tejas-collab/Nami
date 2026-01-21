@@ -1,0 +1,12 @@
+{
+  "name": "Nami AI - Desktop Companion",
+  "short_name": "Nami",
+  "description": "A high-fidelity anime desktop assistant with live animation and voice interaction.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0c",
+  "theme_color": "#ec4899",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
